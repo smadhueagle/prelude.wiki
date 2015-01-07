@@ -9,6 +9,7 @@
 ### Emacs and Shells
 
 - http://www.masteringemacs.org/article/running-shells-in-emacs-overview
+
 ***
 
 ### Scrolling inside emacs terminal
