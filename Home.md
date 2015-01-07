@@ -1,5 +1,10 @@
 # Snippets
 
+### Emacs and Shells
+
+- http://www.masteringemacs.org/article/running-shells-in-emacs-overview
+- 
+
 ### Scrolling inside emacs terminal
 
 From http://stackoverflow.com/questions/5981151/how-to-scroll-up-in-emacs-ansi-term
