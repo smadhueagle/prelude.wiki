@@ -4,7 +4,6 @@
 
 From http://stackoverflow.com/questions/5981151/how-to-scroll-up-in-emacs-ansi-term
 
-***
 
 In general, if you don't need full screen terminal emulation, shell-mode or eshell are better choices.
 
@@ -20,7 +19,6 @@ Take a look at the [Emacs documentation on `term-mode`](https://www.gnu.org/soft
 
 From http://stackoverflow.com/questions/4293554/in-ecb-in-emacs-how-can-i-switch-to-the-browser-window-using-the-keyboard
 
-***
 Keyboard navigation:
 
 ECB windows from bottom to top.
@@ -37,7 +35,6 @@ Main buffer: "C-c . g 1"
 
 From http://stackoverflow.com/questions/4987760/how-to-change-size-of-split-screen-emacs-windows
 
-***
 With the mouse, you can drag the window sizes around.
 
 Click anywhere on the mode line that is not otherwise 'active' (the buffer name is safe, or any unused area to the right hand side), and you can drag up or down.
