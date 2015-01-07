@@ -3,6 +3,7 @@
 ### Scrolling inside emacs terminal
 
 From http://stackoverflow.com/questions/5981151/how-to-scroll-up-in-emacs-ansi-term
+
 >
 In general, if you don't need full screen terminal emulation, shell-mode or eshell are better choices.
 
