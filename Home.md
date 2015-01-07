@@ -1,9 +1,15 @@
 # Snippets
 
+
+### ECB Layouts
+
+- Creating new layouts: http://ecb.sourceforge.net/docs/Creating-a-new-ECB_002dlayout.html
+
+***
 ### Emacs and Shells
 
 - http://www.masteringemacs.org/article/running-shells-in-emacs-overview
-- 
+***
 
 ### Scrolling inside emacs terminal
 
