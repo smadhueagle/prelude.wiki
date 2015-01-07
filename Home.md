@@ -15,3 +15,20 @@ Alternatively, you can scroll backwards a screen at a time with <kbd>C-c C-v</kb
 Take a look at the [Emacs documentation on `term-mode`](https://www.gnu.org/software/emacs/manual/html_node/emacs/Terminal-emulator.html#Terminal-emulator) (most of which applies equally to `ansi-term`) for more for more information.
 
 ***
+
+### ECB Keyboard Navigation
+
+From http://stackoverflow.com/questions/4293554/in-ecb-in-emacs-how-can-i-switch-to-the-browser-window-using-the-keyboard
+
+***
+Keyboard navigation:
+
+ECB windows from bottom to top.
+
+ - Go to history: "C-c . g h"
+ - Go to methods: "C-c . g m" 
+ - Go to sources: "C-c . g s" 
+ - Go to directories: "C-c . g d"
+
+Main buffer: "C-c . g 1"
+***
