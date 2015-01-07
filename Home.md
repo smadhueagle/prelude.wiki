@@ -32,3 +32,46 @@ ECB windows from bottom to top.
 
 Main buffer: "C-c . g 1"
 ***
+
+### Customizing the size of ECB Frames
+
+From http://stackoverflow.com/questions/4987760/how-to-change-size-of-split-screen-emacs-windows
+
+***
+With the mouse, you can drag the window sizes around.
+
+Click anywhere on the mode line that is not otherwise 'active' (the buffer name is safe, or any unused area to the right hand side), and you can drag up or down.
+
+Side-to-side dragging requires a very precise click on the spot where the two mode lines join.
+
+<kbd>C-x</kbd>&nbsp;<kbd>-</kbd> (`shrink-window-if-larger-than-buffer`) will shrink a window to fit its content.
+
+<kbd>C-x</kbd>&nbsp;<kbd>+</kbd> (`balance-windows`) will make windows the same heights and widths.
+
+<kbd>C-x</kbd>&nbsp;<kbd>^</kbd> (`enlarge-window`) increases the height by 1 line, or the prefix arg value. A negative arg shrinks the window. e.g. <kbd>C--</kbd>&nbsp;<kbd>C-1</kbd>&nbsp;<kbd>C-6</kbd>&nbsp;<kbd>C-x</kbd>&nbsp;<kbd>^</kbd> shrinks by 16 rows, as does <kbd>C-u</kbd>&nbsp;<kbd>-</kbd>&nbsp;<kbd>1</kbd>&nbsp;<kbd>6</kbd>&nbsp;<kbd>C-x</kbd>&nbsp;<kbd>^</kbd>.
+
+(There is no default binding for `shrink-window`.)
+
+<kbd>C-x</kbd>&nbsp;<kbd>}</kbd> (`enlarge-window-horizontally`) does likewise, horizontally.  
+<kbd>C-x</kbd>&nbsp;<kbd>{</kbd> (`shrink-window-horizontally`) is also bound by default.
+
+Following one of these commands with `repeat` (<kbd>C-x</kbd>&nbsp;<kbd>z</kbd> to initiate, and just <kbd>z</kbd> for continued repetition) makes it pretty easy to get to the exact size you want.
+
+If you regularly want to do this with a specific value, you could record a keyboard macro to do it, or use something like  
+`(global-set-key (kbd "C-c v") (kbd "C-u - 1 6 C-x ^"))`
+
+Or this:  
+`(global-set-key (kbd "C-c v") (kbd "C-x o C-x 2 C-x 0 C-u - 1 C-x o"))`
+
+Which is a smidgen hacky, so this would be better:
+
+    (defun halve-other-window-height ()
+      "Expand current window to use half of the other window's lines."
+      (interactive)
+      (enlarge-window (/ (window-height (next-window)) 2)))
+
+    (global-set-key (kbd "C-c v") 'halve-other-window-height)
+
+
+Tangentially, I also love `winner-mode` which lets you repeatedly 'undo' any changes to window configurations with <kbd>C-c</kbd>&nbsp;<kbd>left</kbd> (whether the change is the size/number/arrangement of the windows, or just which buffer is displayed). <kbd>C-c</kbd>&nbsp;<kbd>right</kbd> returns you to the most recent configuration. Set it globally with `(winner-mode 1)`
+***
